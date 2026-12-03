@@ -1,51 +1,42 @@
+let studentName = "Anshdeep";
+let subject1 = 85;
+let subject2 = 78;
+let subject3 = 88;
 
-let name = "Anshdeep";
+let totalMarks = subject1 + subject2 + subject3;
+let percentage = (totalMarks / 300) * 100;
 
-let physics = 85;
-let chemistry = 75;
-let maths = 90;
+console.log("Student Name:", studentName);
+console.log("Marks:", subject1, subject2, subject3);
+console.log("Total Marks:", totalMarks + " / 300");
+console.log("Percentage:", percentage.toFixed(2) + "%");
 
-// Calculate total and percentage
-let total = physics + chemistry + maths;
-let percentage = total / 3;
-
-console.log("Student Name:", name);
-console.log("Total Marks:", total);
-console.log("Percentage:", percentage);
-
-// Calculate grade
+let grade;
 if (percentage >= 75) {
-    console.log("Grade: A");
+  grade = "A";
+} else if (percentage >= 60) {
+  grade = "B";
+} else if (percentage >= 40) {
+  grade = "C";
+} else {
+  grade = "Fail";
 }
-else if (percentage >= 60) {
-    console.log("Grade: B");
-}
-else if (percentage >= 40) {
-    console.log("Grade: C");
-}
-else {
-    console.log("Fail");
+console.log("Grade:", grade);
+
+if (percentage > 80 && subject1 > 60 && subject2 > 60 && subject3 > 60) {
+  console.log("Scholarship Status: Eligible for scholarship");
+} else {
+  console.log("Scholarship Status: Not eligible for scholarship");
 }
 
-// Scholarship eligibility
-if (percentage > 80 &&
-    physics > 60 &&
-    chemistry > 60 &&
-    maths > 60) {
-    console.log("Eligible for scholarship");
-}
-else {
-    console.log("Not eligible for scholarship");
-}
-
-// Even numbers from 1 to 20
-let sum = 0;
+console.log("\nEven numbers from 1 to 20:");
+let evenSum = 0;
 
 for (let i = 1; i <= 20; i++) {
-    if (i % 2 == 0) {
-        console.log(i);
-        sum = sum + i;
-    }
+  if (i % 2 === 0) {
+    console.log(i);
+    evenSum += i;
+  }
 }
 
-console.log("Sum of even numbers:", sum);
+console.log("Sum of even numbers from 1 to 20:", evenSum);
