@@ -1,5 +1,5 @@
 
-let name = "Kanishka";
+let name = "Anshdeep";
 
 let physics = 85;
 let chemistry = 75;
